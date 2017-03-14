@@ -31,5 +31,13 @@ When ("petal length > 4.95") and "petal width > 1.75" , the node is completely p
 
 Remaining 7 samples are split in similar fashion , by the remaining 5 leaf nodes into one of the three output classes.
 
+Confusion Matrix
 
 
+
+When run on test data set, the tree had an acuracy of 0.933333333333.
+
+Here is th econfusion matrix (actual vs predicted)
+`    [[20  0  0]`
+     `[ 0 20  0]`
+     `[ 0  4 16]]`
