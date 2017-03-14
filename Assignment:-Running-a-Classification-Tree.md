@@ -16,7 +16,20 @@ The data set has in total 150 Number of instances (50 in each of three classes).
 
 ## Decision Tree 
 
-As part of this assignment, following decision tree is built.
+
 
 ![Decision Tree](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/DT.JPG)
+
+Out of 150 instances, 90 instances are taken into training and  remaining are  taken for testing.
+A decision tree has been built with 'gini' index to determine splitting condition. 
+
+Root node is built on condition - "petal length <=2.45 ".  When true, information gain is maximum and data is classified as "Iris Setosa" class. This is the first leaf node with gini =0.0.
+
+When ("petal length > 2.45 " and "petal length <=4.95") and "petal width <=1.65" , the child node is completely pure and the data  is classified as "Iris Versicol". 27 of the samples fall into this bucket.
+
+When ("petal length > 4.95") and "petal width > 1.75" , the node is completely pure and the data falling into this leaf node is classified as "Iris Virginica". 25 of the samples fall into this bucket.
+
+Remaining 7 samples are split in similar fashion , by the remaining 5 leaf nodes into one of the three output classes.
+
+
 
