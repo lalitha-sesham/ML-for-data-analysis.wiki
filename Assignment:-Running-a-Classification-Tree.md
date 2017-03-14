@@ -14,7 +14,7 @@ The data set has in total 150 Number of instances (50 in each of three classes).
       * Iris Virginica
 
 
-## Hypothesis
+## Decision Tree 
 
 As part of this assignment, following decision tree is built.
 
