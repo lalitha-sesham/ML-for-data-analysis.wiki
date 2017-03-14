@@ -15,9 +15,7 @@ The data set has in total 150 Number of instances (50 in each of three classes).
 
 
 ### Python Code
-I've placed the python code [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/DecisionTree.ipynb)
-
-Data set can be found available [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/tree/master/data)
+I've placed the python code [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/DecisionTree.ipynb) and Data set is available [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/tree/master/data)
 
 ## Decision Tree 
 
