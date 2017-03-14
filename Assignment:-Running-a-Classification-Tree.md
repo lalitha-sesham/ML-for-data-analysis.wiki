@@ -14,6 +14,11 @@ The data set has in total 150 Number of instances (50 in each of three classes).
       * Iris Virginica
 
 
+### Python Code
+I've placed the python code [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/DecisionTree.ipynb)
+
+Data set is placed [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/tree/master/data)
+
 ## Decision Tree 
 
 
