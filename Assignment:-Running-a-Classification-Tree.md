@@ -21,7 +21,7 @@ The data set has in total 150 Number of instances (50 in each of three classes).
 ![Decision Tree](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/DT.JPG)
 
 Out of 150 instances, 90 instances are taken into training and  remaining are  taken for testing.
-A decision tree has been built with 'gini' index to determine splitting condition. 
+A decision tree has been built over this training set, using 'gini' index to determine the splitting condition. 
 
 Root node is built on condition - "petal length <=2.45 ".  When true, information gain is maximum and data is classified as "Iris Setosa" class. This is the first leaf node with gini =0.0.
 
