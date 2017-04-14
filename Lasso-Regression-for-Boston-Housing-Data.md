@@ -89,5 +89,7 @@ Final Regression coefficients after regularization are given below.
 
 ## Summary
 From above table, we can see that LASSO had penalized the least significant variables "RAD_2" and "RAD_4", by making the coefficients zero.
+
 Also we can infer that, "RM" (Average number of rooms) is highly correlated to the target variable - Median House value , in positive direction. 
+
 LSTAT, proportion of lower status population, is having high negative correlation with MEDV. That means social status has high impact on house value. 
