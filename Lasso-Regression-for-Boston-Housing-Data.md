@@ -37,15 +37,21 @@ LASSO being regularization method which does shrinkage and selection of paramete
 
 When alpha=0, cost function is same as normal regression equation, which is nothing but mean squared error (MSE). When alpha tends to infinity, all coefficients tend to zero.
 
-Given below is the plot showing how MSE varies with alpha, L1 Regularization parameter.
+###MSE vs alpha
+Given below is the plot showing how MSE varies with alpha, L1 Regularization parameter. 
+Solid vertical line between 3.5 and 4, is the alpha value, where the cost function is optimized.
 
 ![MSE vs alpha Plot](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/mseVS%20alpha.jpeg)
 
-Solid line shows alpha, where the cost function is optimized.
 
 
+###Lasso coefficient path
 Below plot depicts how coefficients shrink with increase in alpha. ( -log(alpha) is taken for convenience). )
-![Lasso coefficient path](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/LassoCoeffPath.jpeg)
+
+![**Lasso coefficient path**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/LassoCoeffPath.jpeg)
+
+
+### Lasso Regression Coefficients
 
 Final Regression coefficients after regularization are given below. 
 
@@ -71,3 +77,8 @@ Final Regression coefficients after regularization are given below.
 |  ZN       | 0.080749    |
 |  RAD_24   | 0.131064    |
 |  RM       | 0.266166    |
+
+## Summary
+From above table, we can see that LASSO had penalized the least significant variables "RAD_2" and "RAD_4", by making the coefficients zero.
+Also we can infer that, "RM" (Average number of rooms) is highly correlated to the target variable - Median House value , in positive direction. 
+LSTAT, proportion of lower status population, is having high negative correlation with MEDV. That means social status has high impact on house value. 
