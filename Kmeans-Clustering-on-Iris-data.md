@@ -1,9 +1,9 @@
 ### Python Code
-I've placed the python code [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/RandomForest.ipynb) and Data set is available [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/tree/master/data)
+I've placed the python code [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/Kmeans.ipynb) and Data set is available [**here**](https://github.com/lalitha-sesham/ML-for-data-analysis/tree/master/data)
 
 ## About Iris data set
 I've used Iris Plant data set for this assignment.
-This data set has 4 explanatory variables which are continuous in nature  and one response variable which is categorical (with 3 levels). 
+This data set has 4 explanatory variables which are continuous in nature  and one response variable which is categorical (with 3 levels). I'm discarding response variable ('class') in this assignment. But it can give us an estimate of how kmeans algorithm has performed. (not a standard way though)
 
 **Attribute Information:**
 1.    sepal length in cm
@@ -19,22 +19,15 @@ This data set has 4 explanatory variables which are continuous in nature  and on
 The data set has in total 150 Number of instances (50 in each of three classes).
 
 
-## Random Forest implementation 
+## KMeans implementation 
 
-Out of 150 instances, 90 instances are taken into training and  remaining are  taken for testing.
-Random Forest classifier is trained with 25 trees on the training data set and when tested against the validation set, accuracy is reported as **95%**
+Looking at the data, its observed that there is no missing data and also, no outliers observed.
+Next, all features were normalized to avoid any adverse impact on distance calculations.
 
-Here is the confusion matrix (actual vs predicted)
+Once this step is complete, KMeans algorithm is run on this data, in iterations, by changing number of clusters.
+As k (number of clusters) varies from 1 to 9, Mean distance is calculated from cluster centers and Elbow plot is drawn.
 
-`    [[20  0  0]`
-
-`     [ 0 20  0]`
-
-`     [ 0  3 17]]`
-
-
-Further ExtraTreeClassifier is run to extract relative importance of the features.
-
+![ELBOW Method](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/RF_accuracy_vs_trees.JPG)
 **Relative Feature importance**
 
 sepal_length | sepal_width | petal_length | petal_width
