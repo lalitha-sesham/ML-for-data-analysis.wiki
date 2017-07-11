@@ -27,21 +27,20 @@ Next, all features were normalized to avoid any adverse impact on distance calcu
 Once this step is complete, KMeans algorithm is run on this data, in iterations, by changing number of clusters.
 As k (number of clusters) varies from 1 to 9, Mean distance is calculated from cluster centers and Elbow plot is drawn.
 
-![ELBOW Method](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/RF_accuracy_vs_trees.JPG)
-**Relative Feature importance**
+![ELBOW Method](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/Kmeans-ElbowCurve.JPG)
 
-sepal_length | sepal_width | petal_length | petal_width
------------- | ----------- | ------------ | ------------
-0.07152324 | 0.04414324 | 0.39225078 | 0.49208274
+Looking at the Elbow curve, it is seen that at cluster numbers 2,3 and 4 plot is changing directions and after 4, not much change is observed in mean distance.
 
-From above values, it can be inferred that petal length and petal width are major contributors in predicting the flower class and sepal width is having least contribution.
+To check further, PCA is done on the features, with 2 components. Checking the cumulative variance, it is observed that first 2 PCA components cover 99.96% of the variance in the data. So, we are good to use PCA with 2 components.
 
+Further, scatter plots are drawn between pca components, and the points are colored as per cluster labels.
 
-Also, to check minimal number of trees required to attain ~95% accuracy, random classifier is run in loop by varying the number of trees from 1 to 25 and accuracy is noted down for each case.
-Using matplotlib, a plot is drawn between number of trees and accuracy  score.
+![Scatter plot on PCA components - 2 clusters](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/pca_plot_2clusters.JPG)
 
-![Number of Trees vs Accuracy](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/RF_accuracy_vs_trees.JPG)
+![Scatter plot on PCA components - 3 clusters](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/pca_plot_3clusters.JPG)
 
-From the plot it can be seen that for this data set, its sufficient to run single Decision Tree as accuracy with one tree itself is around 93%
+![Scatter plot on PCA components - 4 clusters](https://github.com/lalitha-sesham/ML-for-data-analysis/blob/master/pca_plot_4clusters.JPG)
 
+From the plots, no overlap is observed between clusters, for k = 2, 3 or 4. 
+May be, in such cases, domain understanding will help us in choosing k.
 
